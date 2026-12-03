@@ -7,5 +7,4 @@
 - [[AI Features]]
 - [[API Reference]]
 - [[Testing and CI]]
-- [[Team Workflow]]
-- [[Known Limitations]]
+

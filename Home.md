@@ -18,8 +18,6 @@ Job seekers often manage job listings, resumes and applications across separate 
 | [[AI Features]] | Resume feedback, cover letters and job recommendations |
 | [[API Reference]] | Every backend endpoint |
 | [[Testing and CI]] | Unit tests, acceptance tests and the GitHub Actions pipeline |
-| [[Team Workflow]] | Branching, pull requests, Definition of Ready and Done |
-| [[Known Limitations]] | What is not implemented or has known gaps |
 
 ## Project links
 
